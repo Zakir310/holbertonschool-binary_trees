@@ -1,1 +1,1 @@
-# holbertonschool-binary_trees
+Binary trees in C: functions to create and handle binary trees. Holberton School project.
